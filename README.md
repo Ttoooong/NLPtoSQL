@@ -166,18 +166,6 @@ Semantic-SQL-Agent/
 └── docs/                   # 文档
 ```
 
-## 测试数据说明
-
-数据库 `sap_mock` 包含光伏串焊机行业模拟数据：
-
-| Schema | 表 | 说明 |
-|--------|-----|------|
-| md | kna1, lfa1, mara, makt | 主数据 |
-| sd | vbak, vbap, likp, lips, vbrk | 销售 |
-| mm | ekko, ekpo, mseg, mkpf | 采购 |
-| pp | afko, afpo, afvc | 生产 |
-| im | mard, matdoc, mchb | 库存 |
-
 ## 技术栈
 
 - **后端**: FastAPI, LangGraph, LangChain
