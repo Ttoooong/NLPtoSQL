@@ -1,0 +1,78 @@
+# Schema 配置文件
+# 定义可用的表结构及其描述
+
+schemas:
+  SAPHANADB:
+    description: "SAP HANA 数据库"
+    tables:
+      /1BS/TEST_T_FK:
+        description: "测试外键表"
+        columns:
+          id: "ID"
+          name: "名称"
+      
+      /1BS/TEST_TABLE:
+        description: "测试表"
+        columns:
+          id: "ID"
+          name: "名称"
+          created_at: "创建时间"
+      
+      /1CN/CBPPSAP001:
+        description: "业务处理表 001"
+        columns:
+          id: "ID"
+          data: "数据"
+      
+      /1CN/CBPPSAP016:
+        description: "业务处理表 016"
+        columns:
+          id: "ID"
+          data: "数据"
+      
+      /1CN/CBPPSAP019:
+        description: "业务处理表 019"
+        columns:
+          id: "ID"
+          data: "数据"
+      
+      /1CN/CBPPSAP068:
+        description: "业务处理表 068"
+        columns:
+          id: "ID"
+          data: "数据"
+      
+      /1CN/CBPPSAP118:
+        description: "业务处理表 118"
+        columns:
+          id: "ID"
+          data: "数据"
+      
+      /1CN/CCASAP00001:
+        description: "CAS 业务表 00001"
+        columns:
+          id: "ID"
+          data: "数据"
+      
+      /1CN/CCASAP00002:
+        description: "CAS 业务表 00002"
+        columns:
+          id: "ID"
+          data: "数据"
+
+# 表分组（可选）
+table_groups:
+  test_tables:
+    - /1BS/TEST_T_FK
+    - /1BS/TEST_TABLE
+  
+  business_tables:
+    - /1CN/CBPPSAP001
+    - /1CN/CBPPSAP016
+    - /1CN/CBPPSAP019
+    - /1CN/CBPPSAP068
+    - /1CN/CBPPSAP118
+  
+  cas_tables:
+    - /1CN/CCASAP00001
+    - /1CN/CCASAP00002

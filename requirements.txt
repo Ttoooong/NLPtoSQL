@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+trino
+requests
+pydantic
+python-multipart
+sqlglot
+python-dotenv
+jaydebeapi
+numpy
+langgraph
